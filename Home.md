@@ -1,10 +1,20 @@
 
-# ALDA kubernetes 스터디
+# [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fkube-alda%2Fk8s-in-action%2Fwiki&count_bg=%23A7C2C2&title_bg=%23527FF7&icon=kubernetes.svg&icon_color=%23FFFFFF&title=%EC%98%A4%EB%8A%98%EC%9D%98+%EB%B0%A9%EB%AC%B8%EC%9E%90&edge_flat=false)](https://hits.seeyoufarm.com)
+
+
+# ALDA kubernetes 스터디 
+
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
 
 - 핵심 목차 위주로 선정하여 진행합니다.
 - 매 주 목요일 격주로 진행
 - 한 싸이클 이후 새로운 담당자가 배정됩니다.
 - 내용 정리 및 공유가 필요하신 분들은 WIKI를 활용해주세요. 
+
+
+
 
 ## 목차
 [CLICK!](https://github.com/kube-alda/k8s-in-action/wiki/%EB%AA%A9%EC%B0%A8)
