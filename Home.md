@@ -1,6 +1,5 @@
 
-![header](https://capsule-render.vercel.app/api?type=wave&color=326CE5&height=300&section=header&text=Kube%20𓇼%20ALDA&fontSize=90&fontColor=FFFFFF&fontAlignY=40)
-![footer](https://capsule-render.vercel.app/api?section=footer&color=EA8220)
+![header](https://capsule-render.vercel.app/api?type=waving&color=326CE5&height=300&section=header&text=Kube%20𓇼%20ALDA&fontSize=90&fontColor=FFFFFF&fontAlignY=40)
 
 
 # [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fkube-alda%2Fk8s-in-action%2Fwiki&count_bg=%23A7C2C2&title_bg=%23527FF7&icon=kubernetes.svg&icon_color=%23FFFFFF&title=%EC%98%A4%EB%8A%98%EC%9D%98+%EB%B0%A9%EB%AC%B8%EC%9E%90&edge_flat=false)](https://hits.seeyoufarm.com)
@@ -33,3 +32,4 @@
 
 [1부 2장. Docker와 Kubernetes 첫걸음 _ 김채린 ](https://github.com/kube-alda/k8s-in-action/wiki/1%EB%B6%80-2%EC%9E%A5.-Docker%EC%99%80-Kubernetes-%EC%B2%AB%EA%B1%B8%EC%9D%8C)
 
+![footer](https://capsule-render.vercel.app/api?type=waving&color=F68D2E&height=300&section=footer&text=Kube%20𓇼%20ALDA&fontSize=90&fontColor=FFFFFF&fontAlignY=60)
