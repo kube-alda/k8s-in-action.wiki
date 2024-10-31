@@ -16,7 +16,19 @@
 - 내용 정리 및 공유가 필요하신 분들은 WIKI를 활용해주세요. 
 
 
-
+<table>
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/zzerii"><img src="https://avatars.githubusercontent.com/u/61822411?v=4" width="100px;" alt=""/><br /><sub><b>Infra 김채린</b></sub></a><br /></td>
+      <td align="center"><a href="https://github.com/eager20"><img src="https://avatars.githubusercontent.com/u/24687822?s=96&v=4" width="100px;" alt=""/><br /><sub><b>BE 이권재</b></sub></a><br /></td>
+      <td align="center"><a href="https://github.com/sangwonkimm"><img src="https://avatars.githubusercontent.com/u/44170696?s=96&v=4" width="100px;" alt=""/><br /><sub><b>FE 김상원</b></sub></a><br /></td>
+     <tr/>
+      <td align="center"><a href="https://github.com/YJJANG826"><img src="https://avatars.githubusercontent.com/u/184495340?s=96&v=4" width="100px;" alt=""/><br /><sub><b>Infra 장영진</b></sub></a><br /></td>
+      <td align="center"><a href="https://github.com/mand2"><img src="https://avatars.githubusercontent.com/u/49890231?s=96&v=4" width="100px;" alt=""/><br /><sub><b>BE 김나연</b></sub></a><br /></td>
+      <td align="center"><a href="https://github.com/HONG33333"><img src="https://avatars.githubusercontent.com/u/54498634?s=96&v=4" width="100px;" alt=""/><br /><sub><b>FE 홍정삼</b></sub></a><br /></td>
+    </tr>
+  </tbody>
+</table>
 
 ## 목차
 [CLICK!](https://github.com/kube-alda/k8s-in-action/wiki/%EB%AA%A9%EC%B0%A8)
