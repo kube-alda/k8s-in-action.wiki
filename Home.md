@@ -44,4 +44,17 @@
 
 [1부 2장. Docker와 Kubernetes 첫걸음 _ 김채린 ](https://github.com/kube-alda/k8s-in-action/wiki/1%EB%B6%80-2%EC%9E%A5.-Docker%EC%99%80-Kubernetes-%EC%B2%AB%EA%B1%B8%EC%9D%8C)
 
+
+## 2부 3장. 파드: 쿠버네티스에서 컨테이너 실행
+
+**일시:** 11월 14일(목요일)
+
+**진행자:** 김상원님
+
+### WIKI:
+[1. 도커, 미니쿠베 _ 이권재](https://github.com/kube-alda/k8s-in-action/wiki/1.-%EB%8F%84%EC%BB%A4,-%EB%AF%B8%EB%8B%88%EC%BF%A0%EB%B2%A0)
+
+[1부 2장. Docker와 Kubernetes 첫걸음 _ 김채린 ](https://github.com/kube-alda/k8s-in-action/wiki/1%EB%B6%80-2%EC%9E%A5.-Docker%EC%99%80-Kubernetes-%EC%B2%AB%EA%B1%B8%EC%9D%8C)
+
+
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=F68D2E&height=300&section=footer&text=Kube%20𓇼%20ALDA&fontSize=90&fontColor=FFFFFF&fontAlignY=60)
