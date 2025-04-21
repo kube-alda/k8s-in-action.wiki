@@ -35,7 +35,9 @@
 <li>서비스어카운트가 요청한 작업(조회, 생성 등)에 대한 권한이 있는지 검사해 허용 또는 거부를 결정하고 파드별로 수행 가능한 작업과 접근 가능한 리소스를 효과적으로 통제</li>
 <li>파드 생성 시 서비스어카운트를 설정해야 하며 나중에 변경 불가</li>
 </ul>
-<p><img src="attachment:481ef651-e384-41c3-85cf-2ec04b1cc8d7:image.png" alt="image.png"></p>
+
+![iScreen Shoter - Google Chrome - 250421165436](https://github.com/user-attachments/assets/5ddf1065-2251-4b84-885a-989e5191f34d)
+
 <p>역할 기반 액세스 제어로 클러스터 보안</p>
 <ul>
 <li>
@@ -54,7 +56,8 @@
 <p>yaml 파일 설정방법</p>
 </li>
 </ul>
-<p><img src="attachment:fc910f07-c98c-459b-842a-dd386b550305:image.png" alt="image.png"></p>
+![iScreen Shoter - Google Chrome - 250421165620](https://github.com/user-attachments/assets/a5771750-1a09-40f3-a25d-2eea324b52bd)
+
 
 구분 | 서비스어카운트 (ServiceAccount) | RBAC (Role-Based Access Control)
 -- | -- | --
