@@ -56,7 +56,8 @@
 <p>yaml 파일 설정방법</p>
 </li>
 </ul>
-![iScreen Shoter - Google Chrome - 250421165620](https://github.com/user-attachments/assets/a5771750-1a09-40f3-a25d-2eea324b52bd)
+![iScreen Shoter - Google Chrome - 250421165620](https://github.com/user-attachments/assets/54fab263-ba1c-4013-b74c-dad8fb011de9)
+
 
 
 구분 | 서비스어카운트 (ServiceAccount) | RBAC (Role-Based Access Control)
