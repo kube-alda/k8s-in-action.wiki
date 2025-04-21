@@ -85,3 +85,34 @@
 </li>
 </ul>
 <!-- notionvc: b02bbde8-53ca-4606-bca2-8fd799da85a5 -->
+
+============서비스 어카운트 생성============= 
+system:serviceaccount:dev:my-app-sa
+
+============RBAC 롤 바인딩================
+RBAC
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: my-rolebinding
+  namespace: dev
+subjects:
+- kind: ServiceAccount
+  name: my-app-sa
+  namespace: dev
+roleRef:
+  kind: Role
+  name: my-role
+  apiGroup: rbac.authorization.k8s.io
+  
+  ==============Role 정의===============
+  apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: my-role
+  namespace: dev
+rules:
+- apiGroups: [""]
+  resources: ["pods"]
+  verbs: ["get", "list"]
+
