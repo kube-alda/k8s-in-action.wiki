@@ -56,7 +56,8 @@
 <p>yaml 파일 설정방법</p>
 </li>
 </ul>
-![iScreen Shoter - Google Chrome - 250421165620](https://github.com/user-attachments/assets/54fab263-ba1c-4013-b74c-dad8fb011de9)
+![1234](https://github.com/user-attachments/assets/1025a129-bc7b-48c9-b844-da94801af6ea)
+
 
 
 
